@@ -6,10 +6,10 @@
     "message": "Merhaba 🙂 Uygulama ile ilgili olmasını istediğiniz özellikleri ve hataları info@starnookstudio.com adresinden bildirebilirsiniz."
   },
   "update": {
-    "latestVersionCode": 2,
+    "latestVersionCode": 1,
     "minVersionCode": 1,
-    "url": "https://github.com/ahmetyildiz93/star-player-genel/releases/latest",
-    "message": "Star Player 1.1 çıktı! Zil sesi yapıcı, araba modu, plak modu, uyku zamanlayıcısı, çalma listeleri ve karanlık tema seni bekliyor."
+    "url": "",
+    "message": "Star Player'ın yeni sürümü çıktı. Yeni özellikler ve düzeltmeler için güncelleyin."
   },
   "stats": {
     "enabled": false,
