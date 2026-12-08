@@ -6,10 +6,10 @@
     "message": "Merhaba 🙂 Uygulama ile ilgili olmasını istediğiniz özellikleri ve hataları ahmetyildiz93@protonmail.com adresinden bildirebilirsiniz."
   },
   "update": {
-    "latestVersionCode": 1,
+    "latestVersionCode": 2,
     "minVersionCode": 1,
-    "url": "",
-    "message": "Star Player'ın yeni sürümü çıktı. Yeni özellikler ve düzeltmeler için güncelleyin."
+    "url": "https://github.com/ahmetyildiz93/star-player-genel/releases/latest",
+    "message": "Star Player 1.1 çıktı! Zil sesi yapıcı, araba modu, plak modu, uyku zamanlayıcısı, çalma listeleri ve karanlık tema seni bekliyor."
   },
   "stats": {
     "enabled": false,
