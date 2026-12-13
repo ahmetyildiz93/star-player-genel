@@ -1,6 +1,6 @@
 # Star Player – Gizlilik Politikası
 
-_Son güncelleme: 23 Kasım 2026_
+_Son güncelleme: 13 Aralık 2026_
 
 Star Player, telefonunuzdaki müzik dosyalarını çalan ücretsiz ve reklamsız bir müzik çalardır. Bu sayfa, uygulamanın hangi verilere eriştiğini ve bunları nasıl kullandığını açıklar.
 
@@ -31,13 +31,13 @@ Uygulama herkese uygundur ve çocuklardan bilerek veri toplamaz, çünkü kimsed
 Bu politika değişirse güncel hâli bu sayfada yayımlanır.
 
 ## İletişim
-Sorularınızı ve önerilerinizi https://github.com/ahmetyildiz93/star-player-genel/issues adresinden iletebilirsiniz.
+Sorularınızı ve önerilerinizi info@starnookstudio.com adresine e-posta ile iletebilirsiniz.
 
 ---
 
 # Star Player – Privacy Policy (English)
 
-_Last updated: 23 November 2026_
+_Last updated: 13 December 2026_
 
 Star Player is a free, ad-free music player for the music files on your phone.
 
@@ -47,4 +47,4 @@ Star Player is a free, ad-free music player for the music files on your phone.
 - **Settings** stay on your device.
 - **Lyrics:** when you open lyrics, the app sends the current song's **artist, title and duration** to [LRCLIB](https://lrclib.net), a free lyrics database, and stores the result on your device. No information identifying you is sent. If you never open lyrics, no network requests are made.
 - **App settings & announcements:** on launch the app downloads a small settings file from GitHub (raw.githubusercontent.com). No information about you is sent.
-- **Contact:** https://github.com/ahmetyildiz93/star-player-genel/issues
+- **Contact:** info@starnookstudio.com
